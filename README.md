@@ -1,1 +1,1 @@
-# hello-world
+# hello-world I am Geographer who practices geospatial analysis with GIS. Remote sensing and photogrammetry provides the spatial data necessary for quality spatial analysis which supports decision makers in their efforts to respond to natural disasters or support the implementation of a new urban plan.   
